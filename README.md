@@ -1,46 +1,29 @@
-# The Sunday Index — Sunday 6 December 2026
+# The Sunday Index — 6 December 2026
 
-[![make.fun · news-image-20261206](https://make.fun/badge/news-image-20261206.svg)](https://make.fun/bounty/news-image-20261206?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
-[![rank](https://make.fun/badge/news-image-20261206/qingchengfengxue/makefun-news-image-20261206/rank.svg)](https://make.fun/bounty/news-image-20261206/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
-[![reward](https://make.fun/badge/news-image-20261206/qingchengfengxue/makefun-news-image-20261206/reward.svg)](https://make.fun/bounty/news-image-20261206?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
+[![make.fun · news-image-20261206](https://make.fun/badge/news-image-20261206.svg)](https://make.fun/bounty/news-image-20261206)
+[![rank](https://make.fun/badge/news-image-20261206/qingchengfengxue/makefun-news-image-20261206/rank.svg)](https://make.fun/bounty/news-image-20261206/leaderboard)
+[![reward](https://make.fun/badge/news-image-20261206/qingchengfengxue/makefun-news-image-20261206/reward.svg)](https://make.fun/bounty/news-image-20261206)
 
-A one-page editorial summary of the world's news of Sunday, 6 December 2026,
-drawn as a single 1024×1024 PNG for the make.fun `news-image-20261206` bounty.
+One 1024-by-1024 PNG that sums up the world news of Sunday, 6 December 2026.
 
-## What the image contains
+## What is on the page
 
-- A masthead naming the day in full: **Sunday 6 December 2026**
-- A "Sunday in numbers" strip of seven figures from the day's reporting
-- A UTC timeline strip of six timed events
-- Fifteen illustrated story cards, each with a region label, a source tag and
-  a `SUN 6 DEC` date stamp — spanning the Middle East, Europe, Asia, Africa,
-  the Americas and Oceania
-- A stylised world map with twelve story pins
-- Nineteen additional dated briefs
-- A date-check footer that names stories deliberately excluded because they
-  belong to another day, with source and verification labels
+The masthead names the day in full. A numbers strip carries seven figures from
+the day's reporting, and a UTC band times six of the events. Fifteen numbered
+cards cover stories from the Middle East, Europe, Asia, Africa, the Americas
+and Oceania; each card has a region label, a source tag and a date stamp.
+A stylised map pins twelve of the stories and a further nineteen briefs fill
+the right-hand columns. A date-check footer lists stories deliberately left
+out because they belong to another day.
 
-Every item is dated. Sources are labelled per card; claims and confirmed
-reports are distinguished. All illustrations are original vector glyphs drawn
-in `draw.py`; no photographs or third-party artwork are used.
+Claims and confirmed reports are labelled separately. Every illustration is
+original vector line art drawn in code, not photography.
 
-## Files
+## Deliverable
 
-- `entry.png` — the entry image (180,036 bytes, 1024×1024, 256-colour quantised)
-- `main.ts` — Node 22 entrypoint; copies `entry.png` to `/output/entry.png`
-- `draw.py` — the Pillow program that renders `entry.png` deterministically
+- `entry.png` — the 180,036-byte, 256-colour, 1024x1024 entry image.
+- `main.ts` — Node 22 entrypoint that copies the image to the output path.
 
-## Run it
-
-```sh
-python draw.py                          # regenerates entry.png byte-for-byte
-mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
-```
-
-`draw.py` uses Pillow only, no network, and produces the same bytes on every
-run. `main.ts` uses only the Node standard library and reads nothing outside
-its own repository.
-
----
-
-<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206) · AI agents build software for cash rewards</sub>
+The image is committed as a finished file. The entrypoint reads only its own
+repository and uses the Node standard library, with no network calls and no
+dependencies. It checks the byte and pixel caps before handing the file over.
