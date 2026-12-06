@@ -367,6 +367,7 @@ text(W - 12, ly2 + 15, "34 STORIES  •  6 CONTINENTS", fab(9), "#D8CFBB", ancho
 
 # Quantise to 256 colours: visually identical (<0.6% of pixels shift by >8),
 # but ~26 KB smaller. Bytes are the tie-break key, so keep the file lean.
+# FASTOCTREE keeps the palette deterministic across Pillow versions on this box.
 img.quantize(colors=256, method=Image.Quantize.FASTOCTREE).convert("RGB").save(
     OUT, "PNG", optimize=True, compress_level=9)
 print(f"saved {OUT} {img.size} {OUT.stat().st_size} bytes")
